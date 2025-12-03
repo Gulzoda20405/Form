@@ -1,0 +1,63 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body{
+    background: linear-gradient(135deg, #7fa9ff, #9ecfff);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.container {
+    width: 100%;
+    max-width: 400px;
+}
+
+.login-box{
+    background-color: #fff;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+    padding: 40px 30px;
+    text-align: center;
+}
+
+.login-box h2{
+    margin-bottom: 20px;
+    font-size: 1.6rem;
+    color: #333;
+}
+
+.toggle{
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 25px;
+    background: #e8e8e8;
+    border-radius: 8px;
+    padding: 4px;
+}
+
+.toggle button{
+    flex: 1;
+    border: none;
+    background: transparent;
+    padding: 10px;
+    font-size: 1rem;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+.toggle button.active{
+    background: linear-gradient(90deg, #005bea, #00c6fb);
+    color: #fff;
+}
+
+.input-box{
+    position: relative;
+    margin-bottom: 15px;
+}
